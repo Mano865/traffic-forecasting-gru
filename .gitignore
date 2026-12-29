@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.h5
+*.keras
+*.npy
+*.pkl
+*.pth
+*.pt
+notebooks/*/
+notebooks/*.csv
+notebooks/*.xlsx
+notebooks/*.json
+notebooks/*.zip

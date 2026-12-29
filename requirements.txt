@@ -1,0 +1,9 @@
+# Direct notebook dependencies. Resolve in a fresh environment and record working versions.
+jupyterlab
+tensorflow
+keras
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
